@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hotel booking</title>
+
+    <style>
+      body {
+        padding: 0;
+        margin: 0;
+        font-family: Poppins;
+      }
+      .home a {
+        text-decoration: none;
+        color: rgba(3, 85, 237, 0.397);
+        margin-left: 20px;
+      }
+      nav {
+        background-color: rgb(255, 255, 255);
+        position: absolute;
+        z-index: 10;
+        width: 95%;
+        padding: 10px 25px;
+        margin: 0 20px;
+        margin-top: 10px;
+      }
+      #home {
+        position: relative;
+        background-image: url("Images/Hotel_image.jpg");
+        height: 45rem;
+        background-size: cover;
+        background-position: center;
+
+        display: flex;
+      }
+      .intro {
+        display: flex;
+        margin-top: 12rem;
+        margin-left: 10rem;
+        color: white;
+        font-size: 40px;
+      }
+      .avail {
+        display: flex;
+        justify-content: space-around;
+        padding: 50px;
+      }
+      .avail input {
+        width: 10rem;
+        padding: 7px 10px;
+        background-color: rgb(6, 24, 57);
+        color: rgb(163, 161, 161);
+      }
+      .btn1 {
+        margin-left: 20px;
+        padding: 11px 20px;
+        background-color: rgba(3, 85, 237, 0.604);
+        border: none;
+        color: white;
+        font-weight: 400;
+        border-radius: 20px;
+        font-family: Science Gothic;
+      }
+      .btn2 {
+        margin-left: 20px;
+        padding: 10px 20px;
+        background-color: white;
+        border: none;
+        font-weight: 400;
+        border-radius: 20px;
+        font-family: Science Gothic;
+      }
+      .about {
+        background-color: white;
+        display: flex;
+        justify-content: center;
+        font-family: Science Gothic;
+      }
+      .avail a {
+        text-decoration: none;
+        color: black;
+      }
+      .about {
+        padding: 30px;
+        margin: 20px 10px;
+      }
+      .form2 {
+        background-color: rgb(6, 24, 57);
+        display: flex;
+        justify-content: center;
+        padding-top: 80px;
+        padding-bottom: 80px;
+      }
+      .form_cover {
+        width: 450px;
+        padding: 30px 40px;
+        border-radius: 8px;
+      }
+      .form2 input {
+        display: flex;
+      }
+      .form_cover form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+      .form_cover label {
+        color: black;
+        font-weight: 600;
+        padding-left: 20px;
+        margin-bottom: -8px;
+      }
+
+      .form_cover input,
+      .form_cover select,
+      .form_cover textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #c8c8c8;
+        border-radius: 5px;
+        font-size: 14px;
+      }
+      .form_cover textarea {
+        height: 120px;
+      }
+      .date-time {
+        display: flex;
+        gap: 10px;
+      }
+
+      .submit_btn2 {
+        background: rgba(3, 85, 237, 0.604);
+        color: white;
+        padding: 12px;
+        border: none;
+        border-radius: 20px;
+        font-size: 16px;
+        font-weight: 600;
+        margin-top: 10px;
+      }
+    </style>
+
+    <!-- google font link Poppins-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- google font Science Gothic -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Science+Gothic:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- google font MonteCarlo -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=MonteCarlo&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Science+Gothic:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="main">
+      <div class="home" id="home">
+        <nav
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+          "
+        >
+          <p
+            style="
+              color: rgba(3, 85, 237, 0.604);
+              font-size: 20px;
+              font-weight: 700;
+              font-family: Science Gothic;
+            "
+          >
+            Silver Beach
+          </p>
+          <span style="font-weight: 600">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#rooms">Rooms</a>
+            <a href="#contact">Contact</a>
+          </span>
+        </nav>
+
+        <div class="intro">
+          <h1 style="font-family: MonteCarlo">
+            The Perfect<br />Base For You !
+          </h1>
+        </div>
+      </div>
+
+      <div id="rooms" class="avail" style="background-color: rgb(6, 24, 57); color: white">
+        <form>
+          <label for="date">Arrival Date</label>
+          <input type="date" placeholder="Your Arrival Date" id="date" />
+          <label for="date" style="margin-left: 30px">Departure Date</label>
+          <input type="date" placeholder="Your Departure Date" id="date" />
+          <label for="date" style="margin-left: 30px">Guests</label>
+          <input type="number" placeholder="No.of Guests" id="date" />
+          <button class="btn1">Check Availability</button>
+          <button class="btn2"><a href="#contact">Book Now</a></button>
+        </form>
+      </div>
+      <!-- ABOUT PAGE -->
+
+      <section
+        class="about"
+        id="about"
+        style="display: flex; flex-direction: column; align-items: center"
+      >
+        <h1>About Us</h1>
+        <p>
+          At Silver Beach Hotel, we believe every stay should feel effortless
+          and memorable. Located in a peaceful coastal setting, our hotel blends
+          comfort, luxury, and warmth to give guests a truly relaxing
+          experience. From our beautifully designed rooms to our attentive
+          service, we aim to make you feel at home from the moment you arrive.
+          Whether you're here for a family vacation, a romantic getaway, or a
+          quiet weekend escape, we are committed to making your stay
+          exceptional.
+        </p>
+      </section>
+
+      <section class="form2" id="contact">
+        <div class="form_cover" style="background-color: white">
+          <form style="padding: 30px">
+            <!-- First Name -->
+            <label for="firstname">First Name</label>
+            <input type="text" placeholder="First Name" id="firstname" />
+
+            <!-- Last Name -->
+            <label for="lastname">Last Name</label>
+            <input type="text" placeholder="Last Name" id="lastname" />
+
+            <!-- Email -->
+            <label for="email">Email</label>
+            <input type="email" placeholder="ex. myname@gmail.com" id="email" />
+
+            <!-- Select -->
+            <label for="room">Room Type</label>
+            <select>
+              <option value="">--Choose your Room--</option>
+              <option value="single">Single Bed</option>
+              <option value="single">Double Bed</option>
+              <option value="single">Single Bed with Sea View</option>
+              <option value="single">Double Bed with Sea View</option>
+            </select>
+
+            <!-- Number -->
+            <label for="guest">Number of Guests</label>
+            <input type="number" placeholder="e.g. 5" id="guest" />
+
+            <!-- Arrival Date and Time -->
+            <label for="DateTime">Arrival Date & Time</label>
+            <div class="date-time">
+              <input type="date" />
+              <input type="time" />
+            </div>
+
+            <!-- Departure Date and Time -->
+            <label for="DateTime">Departure Date</label>
+            <div class="date-time">
+              <input type="date" />
+              <input type="time" />
+            </div>
+
+            <!-- CheckBox -->
+            <p>Free Pickup?</p>
+
+            <div
+              style="display: flex; align-items: center; margin-bottom: 10px"
+            >
+              <input type="checkbox" id="yes" />
+              <label for="yes">Yes Please</label>
+
+              <input type="checkbox" id="no" />
+              <label for="no">No Thanks</label>
+            </div>
+            <!-- Textarea message -->
+            <label for="requests">Special Requests</label>
+            <textarea id="requests"></textarea>
+
+            <!-- Submit button -->
+            <button type="submit" class="submit_btn2">Book Now</button>
+          </form>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
